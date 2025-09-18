@@ -137,3 +137,4 @@ bootdev config colors
 ```bash
 bootdev config colors --reset
 ```
+Joseline Kahunde's version of Boot.dev's Notely app.
